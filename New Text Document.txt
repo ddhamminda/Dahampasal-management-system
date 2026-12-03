@@ -1,0 +1,430 @@
+Conversation Log
+# ධම්මානන්ද දහම් පාසල – ආරගොඩ
+## Complete School Management Web Application – Development Prompt
+
+Develop a complete, professional, secure and fully functional Web Application for **ධම්මානන්ද දහම් පාසල – ආරගොඩ (Dhammananda Dhamma School – Aragoda), Sri Lanka.**
+
+This must be a real database-driven School Management System, not merely a static website or visual prototype.
+
+### 1. Language and Design
+
+- Entire application interface must be in Sinhala.
+- Support Unicode Sinhala fonts.
+- Modern, clean and professional design.
+- Use white, light green and golden colours.
+- Use Buddhist-inspired visual elements tastefully.
+- Responsive design for Windows computers, tablets and mobile phones.
+- Simple navigation with a left-side sidebar.
+- Easy-to-use forms, tables, search and filters.
+
+### 2. Main Dashboard
+
+Create a dashboard showing:
+
+- Total number of students.
+- Total number of teachers.
+- Number of classes.
+- Number of registered parents.
+- Today's student attendance.
+- Upcoming examinations.
+- Upcoming competitions.
+- Recent activities.
+- Quick access buttons to all major sections.
+
+### 3. Teacher Management – ආචාර්ය මණ්ඩලය
+
+Create a teacher registration and management module.
+
+Teacher information fields:
+
+- Teacher ID (automatically generated).
+- Full name.
+- Address.
+- National Identity Card number.
+- Date of birth.
+- Employment / occupation.
+- Bank account number.
+- Bank name and branch.
+- Appointment date.
+- Educational qualifications.
+
+Educational qualification checkboxes:
+
+- දහම් පාසල් අවසානය
+- ධර්ම චාර්ය
+- දහම් සරසවි
+- සාමාන්‍ය පෙළ
+- උසස් පෙළ
+- උපාධි
+- විශ්‍රාමික ගුරු
+
+Features:
+- Add, edit, view and delete teacher records.
+- Search teachers by name and ID.
+- View individual teacher profiles.
+- Assign teachers to administrative sections.
+- Generate teacher information reports.
+
+### 4. Parent and Guardian Management – දෙමාපියන්
+
+Create a parent and guardian information module.
+
+Father's information:
+- Name with initials.
+- Address.
+- NIC number.
+- Telephone number.
+- WhatsApp number.
+
+Mother's information:
+- Name with initials.
+- Address.
+- NIC number.
+- Telephone number.
+- WhatsApp number.
+
+Guardian's information:
+- Name with initials.
+- Address.
+- NIC number.
+- Telephone number.
+- WhatsApp number.
+
+Allow multiple children to be linked to the same parent or guardian.
+
+### 5. Student Management – සිසු දරුවන්
+
+Create a complete student registration system.
+
+Student fields:
+
+- Student ID (automatically generated).
+- Student name.
+- Address.
+- Date of birth.
+- Grade / class.
+- Father.
+- Mother.
+- Guardian.
+- Registration date.
+- Student photograph (optional).
+
+Features:
+
+- Register new students.
+- Update student information.
+- View complete student profiles.
+- Search by student name, ID and grade.
+- Filter students by class.
+- Transfer students between grades.
+- Maintain student history.
+- Print student information.
+
+### 6. Administrative Documents – පරිපාලන ලිපි ලේඛන
+
+Create a document management system.
+
+Documents to store:
+
+- Birth certificate copy.
+- Registration certificate copy.
+
+Features:
+
+- Upload PDF and image files.
+- Link documents to individual students.
+- View and download documents.
+- Update or replace documents.
+- Restrict access to authorized users.
+
+### 7. Competition Management – තරග
+
+Create a competition management module with three categories:
+
+1. Grade-level competitions – ශ්‍රේණි තරග.
+2. Competitions organized by the Dhamma School – දහම් පාසලෙන් පවත්වනු ලබන තරග.
+3. District-level competitions – දිස්ත්‍රික් තරග.
+
+Features:
+
+- Create competitions.
+- Select competition category.
+- Assign grades and participants.
+- Record student participation.
+- Enter results and achievements.
+- Generate competition reports.
+
+### 8. Examination Management – විභාග
+
+Create an examination management module.
+
+Features:
+
+- Create examinations.
+- Select examination date.
+- Select grade.
+- Register students.
+- Enter subject marks.
+- Calculate total marks and results.
+- Generate individual student result reports.
+- Generate class-wise examination reports.
+
+### 9. මල් ලකුණු කිරීම
+
+Create a separate module for managing මල් ලකුණු කිරීම්.
+
+Required fields:
+
+- Date.
+- Grade.
+- Student name.
+- Marks / points awarded.
+
+Allow recording, editing, searching and generating reports.
+
+### 10. Tea and Refreshment Management – තේපැන් සංග්‍රහය
+
+Create a parent participation management module.
+
+Features:
+
+- Register parents.
+- Assign refreshment responsibilities.
+- Record scheduled dates.
+- Maintain a participation history.
+- Generate monthly schedules.
+
+### 11. Office Administration – කාර්යාල කටයුතු
+
+Create an administrative staff allocation system.
+
+Allow teachers to be assigned to the following sections:
+
+1. ලිපි ලේඛන අංශය.
+2. සාහිත්‍ය අංශය.
+3. විභාග කටයුතු අංශය.
+4. සංග්‍රහ කටයුතු අංශය.
+
+Features:
+
+- Assign teachers to sections.
+- Record assigned responsibilities.
+- View teachers by section.
+- Change assignments.
+- Generate section-wise reports.
+
+### 12. Additional Recommended Features
+
+Add the following useful functions:
+
+- Daily student attendance management.
+- Class and grade management.
+- Teacher attendance management.
+- Student promotion to the next grade.
+- Parent contact directory.
+- Notifications and announcements.
+- PDF report generation.
+- Excel / CSV data export.
+- Printable student and teacher lists.
+- Automatic database backup.
+- Dashboard statistics and charts.
+
+### 13. User Accounts and Security
+
+Create a secure login system with role-based permissions.
+
+User roles:
+
+**Super Administrator**
+- Full access to all modules.
+- Manage users and permissions.
+- Manage backups and system settings.
+
+**Principal / Head Administrator**
+- Manage students, teachers, parents, examinations and reports.
+
+**Teachers**
+- Access only authorized student, class and examination information.
+
+**Office Staff**
+- Access authorized administrative and document management functions.
+
+Security requirements:
+
+- Secure authentication.
+- Role-based access control.
+- Protect personal information and bank details.
+- Encrypt sensitive information.
+- Secure document uploads.
+- Record important administrative activities in an audit log.
+- Never expose private information to unauthorized users.
+
+### 14. Database and Technical Requirements
+
+Use a reliable relational database such as PostgreSQL with Supabase.
+
+Requirements:
+
+- Properly designed database tables and relationships.
+- Unique student and teacher IDs.
+- Avoid duplicate student and parent records.
+- Link multiple children to the same parent.
+- Store documents securely.
+- Validate all input fields.
+- Implement proper CRUD operations (Create, Read, Update, Delete).
+- Ensure data persistence.
+- Implement automatic backup and recovery procedures.
+
+### 15. Reports
+
+Create a dedicated reports section with:
+
+- Student registration reports.
+- Grade-wise student lists.
+- Teacher information reports.
+- Parent information reports.
+- Attendance reports.
+- Examination result reports.
+- Competition reports.
+- මල් ලකුණු කිරීම reports.
+- Administrative section reports.
+- Parent refreshment schedules.
+
+Allow reports to be exported as PDF and Excel / CSV and printed.
+
+### 16. Final Development Instructions
+
+Build the complete application with all modules connected to the database.
+
+Do not create buttons that do nothing.
+
+Every form, menu, search function, save button, edit button, delete button and report function must work correctly.
+
+Include sample data only for testing and provide an option to remove it before actual deployment.
+
+Make the application easy for non-technical school administrators to operate.
+
+The final product must be a secure, professional and fully functional Sinhala-language Dhamma School Management Web Application for:
+
+**ධම්මානන්ද දහම් පාසල – ආරගොඩ.**
+
+පරීක්ෂණ දත්ත ඉවත් කිරීම සහ දත්ත සමුදා උපස්ථ ප්‍රතිසාධන ක්‍රියාවලිය සත්‍යාපනය කරමින් පවතී...
+
+ධම්මානන්ද දහම් පාසල – ආරගොඩ සඳහා සම්පූර්ණ සිංහල භාෂාමය, දත්ත සමුදා පදනම් කරගත් පාසල් කළමනාකරණ වෙබ් යෙදුම සාර්ථකව නිර්මාණය කර සත්‍යාපනය කරන ලදී.
+
+ප්‍රධාන විශේෂාංග හා ගොනු ව්‍යුහය
+සිංහල අතුරුමුහුණත සහ බෞද්ධ සෞන්දර්යාත්මක නිර්මාණය: index.php, app.css, app.js, i18n-si.js — සුදු, ලා කොළ සහ රන්වන් වර්ණ තේමාව, Unicode සිංහල අකුරු, ධර්මචක්‍ර සංකේත, වම් පස සංචාලන තීරුව (Sidebar) සහ ජංගම/ටැබ්ලට්/පරිගණක ප්‍රතිචාරාත්මක (responsive) නිර්මාණය.
+සබැඳි දත්ත සමුදාය සහ ස්වයංක්‍රීය ආරම්භය:
+Database.php සහ config.php — පළමු ධාවනයේදී storage/database/dahampasal.sqlite ස්වයංක්‍රීයව නිර්මාණය කර schema_sqlite.sql සහ Seeder.php ක්‍රියාත්මක කරයි.
+MySQL/MariaDB සහ PostgreSQL / Supabase සඳහා schema_mysql.sql සහ schema_postgres.sql ඇතුළත් කර ඇත.
+ආරක්ෂාව, සංකේතාංකනය සහ RBAC:
+Auth.php — super_admin, principal, teacher, office_staff භූමිකා 4 සඳහා අවසර පාලනය, CSRF ආරක්ෂාව, සැසි ආරක්ෂාව සහ පිවිසුම් සීමා කිරීම.
+Crypto.php — ආචාර්ය බැංකු ගිණුම් අංක සහ ජා.හැ.අංක AES-256-GCM මගින් සංකේතාංකනය කර, අනවසර භූමිකාවලට සඟවා පෙන්වයි.
+Audit.php — පිවිසුම් සහ සියලු පරිපාලන ක්‍රියාකාරකම් සටහන් කරයි.
+සම්පූර්ණ කළමනාකරණ මොඩියුල (api.php සහ src/Controllers/ / assets/js/modules/):
+ප්‍රධාන පුවරුව (DashboardController.php, dashboard.js)
+ආචාර්ය මණ්ඩලය (TeacherController.php, teachers.js) — ස්වයංක්‍රීය TCH-XXXX අංක, අධ්‍යාපන සුදුසුකම් 7, පැතිකඩ සහ වාර්තා.
+දෙමාපියන් හා භාරකරුවන් (ParentController.php, parents.js) — පියා/මව/භාරකරු තොරතුරු, දරුවන් කිහිප දෙනෙකු සම්බන්ධ කිරීම, අනුපිටපත් NIC වැළැක්වීම.
+සිසු දරුවන් (StudentController.php, students.js) — ස්වයංක්‍රීය STD-XXXX අංක, ඡායාරූප, ශ්‍රේණි මාරු/උසස් කිරීම, සිසු ඉතිහාසය, මුද්‍රණය.
+පරිපාලන ලිපි ලේඛන (DocumentController.php, documents.js) — උප්පැන්න සහ ලියාපදිංචි සහතික (PDF/JPG/PNG/WebP) උඩුගත කිරීම, බැලීම, බාගැනීම සහ ප්‍රතිස්ථාපනය.
+තරග කළමනාකරණය (CompetitionController.php, competitions.js) — ශ්‍රේණි තරග, දහම් පාසල් තරග, දිස්ත්‍රික් තරග සහ ප්‍රතිඵල.
+විභාග හා ප්‍රතිඵල (ExamController.php, exams.js) — විභාග නිර්මාණය, ලියාපදිංචිය, විෂය ලකුණු, ස්වයංක්‍රීය ස්ථාන/ශ්‍රේණි ගණනය, පුද්ගලික හා පන්ති වාර්තා.
+මල් ලකුණු කිරීම (MalLakunuController.php, mal_lakunu.js) — සටහන් කිරීම, සංස්කරණය, ප්‍රමුඛ ලැයිස්තුව සහ වාර්තා.
+තේපැන් සංග්‍රහය (RefreshmentController.php, refreshments.js) — දෙමාපිය වගකීම්, මාසික කාලසටහන් සහ ඉතිහාසය.
+කාර්යාල කටයුතු (OfficeAdminController.php, office_admin.js) — ලිපි ලේඛන, සාහිත්‍ය, විභාග කටයුතු සහ සංග්‍රහ කටයුතු අංශ 4.
+අමතර විශේෂාංග: ශ්‍රේණි/පන්ති (classes.js), සිසු හා ආචාර්ය පැමිණීම (attendance.js), දැනුම්දීම් (announcements.js), වාර්තා 10 ක් සමඟ PDF මුද්‍රණය හා UTF-8 CSV/Excel අපනයනය (reports.js), ස්වයංක්‍රීය උපස්ථ/ප්‍රතිසාධනය සහ පරීක්ෂණ දත්ත ඉවත් කිරීම (system.js).
+සත්‍යාපන ප්‍රතිඵල (Verification)
+සියලු PHP ගොනු (24) php -l මගින්ද, සියලු JavaScript මොඩියුල node --check මගින්ද දෝෂ රහිතව සමත් විය.
+අවසන් සංස්කරණවලින් පසුව verify_e2e.mjs සහ verify_purge_restore.mjs මගින් සජීවී PHP සේවාදායකයක් මත සත්‍යාපනය කළ අතර:
+අනවසර ප්‍රවේශ අවහිර කිරීම (401/403), CSRF ආරක්ෂාව, RBAC අවසර සීමා කිරීම්,
+AES-256-GCM සංකේතාංකනය (SQLite තුළ පැහැදිලි පෙළ ගබඩා නොවන බව තහවුරු කිරීම),
+ගොනු උඩුගත කිරීම (magic-byte සත්‍යාපනය හා අනවසර ගොනු ප්‍රතික්ෂේප කිරීම),
+වාර්තා වර්ග 10 ම උත්පාදනය,
+දත්ත සමුදා උපස්ථය (Backup), ප්‍රතිසාධනය (Restore) සහ පරීක්ෂණ දත්ත ඉවත් කිරීම (remove_sample_data) යන සියල්ල සම්පූර්ණයෙන් සමත් විය.
+භාවිතා කරන ආකාරය
+XAMPP Control Panel හරහා Apache ආරම්භ කර බ්‍රවුසරයේ http://localhost/Dahampasal/ විවෘත කරන්න (විස්තර README.md හි ඇත).
+පරීක්ෂණ පිවිසුම් ගිණුම්:
+ප්‍රධාන පරිපාලක: admin / Admin@123
+ප්‍රධානාචාර්ය: principal / Principal@123
+ආචාර්ය: teacher1 / Teacher@123
+කාර්යාල කාර්ය මණ්ඩලය: office1 / Office@123
+සැබෑ පාසල් භාවිතය ආරම්භ කිරීමට පෙර පද්ධති සහ ආරක්ෂාව → පාසල් සැකසුම් හා පරීක්ෂණ දත්ත → සියලු පරීක්ෂණ දත්ත ඉවත් කරන්න බොත්තම මගින් පරීක්ෂණ දත්ත ඉවත් කරන්න.
+දෙමවුපියන් යටතේ පියාගේ විස්තර නැත ඒය යොදන්න, 
+
+දෙමාපියන් හා සිසු දරුවන් මොඩියුල යටතේ පියාගේ සම්පූර්ණ විස්තර පැහැදිලිව දැක්වීමට සහ ඇතුළත් කිරීමට පහත යාවත්කාලීන කිරීම් සිදු කරන ලදී:
+
+දෙමාපියන් වගුව, ආකෘති පත්‍රය සහ සෙවීම (parents.js, ParentController.php):
+වගුවේ පියාගේ තොරතුරු තීරුව තුළ පියාගේ නම, ලිපිනය, දුරකථන අංකය, WhatsApp අංකය සහ NIC අංකය පෙන්වන ලෙස සකස් කරන ලදී (මව සහ භාරකරු සඳහාද ලිපින එකතු කර ඇත).
+නව දෙමාපිය ලියාපදිංචි හා සංස්කරණ ආකෘති පත්‍රයේ පියාගේ තොරතුරු (පියාගේ නම (මුලකුරු සමඟ), ජාතික හැඳුනුම්පත් අංකය, ලිපිනය, දුරකථන අංකය, WhatsApp අංකය) පැහැදිලිව ලේබල් කර ඇති අතර, ලිපිනය අනුවද සෙවීමේ හැකියාව එක් කරන ලදී.
+නියැදි දත්ත (FAM-0005) සම්පූර්ණ කිරීම (Seeder.php):
+වගුවේ පළමු පේළිය ලෙස පෙනුණු FAM-0005 වාර්තාවේ හිස්ව තිබූ පියාගේ විස්තර (ටී. එම්. කුලරත්න, ලිපිනය, NIC, දුරකථන හා WhatsApp) සම්පූර්ණ කර දත්ත සමුදාය නැවත ආරම්භ කරන ලදී.
+සිසු ලියාපදිංචිය හා පැතිකඩ (students.js, StudentController.php):
+සිසු පැතිකඩ තුළ පියාගේ (සහ මව/භාරකරුගේ) නම, ලිපිනය, NIC, දුරකථන හා WhatsApp විස්තර සම්පූර්ණයෙන් පෙන්වයි.
+නව සිසු ලියාපදිංචි කිරීමේ ආකෘති පත්‍රය තුළම + නව පියා / මව / භාරකරු එක් කරන්න බොත්තම මගින් පියාගේ විස්තර සෘජුවම ඇතුළත් කර සිසුවාට සම්බන්ධ කළ හැක.
+දෙමාපිය වාර්තාව (ReportController.php):
+දෙමාපිය තොරතුරු වාර්තාවට සහ CSV/මුද්‍රණ අපනයනයට පියාගේ ලිපිනය සහ WhatsApp අංකය ඇතුළත් කරන ලදී.
+සත්‍යාපනය
+වෙනස් කළ සියලු PHP සහ JavaScript ගොනු (php -l, node --check) දෝෂ රහිතව සමත් වූ අතර, verify_e2e.mjs මගින් පවුල් 5 හිම පියාගේ නම, ලිපිනය සහ දුරකථන විස්තර ඇතුළත් බවද ඇතුළුව සම්පූර්ණ E2E පරීක්ෂාව සමත් විය. (බ්‍රවුසරයේ පැරණි ගොනු cache වී ඇත්නම් Ctrl + F5 මගින් refresh කරන්න.)
+        $user = Auth::requirePermission('reports.view');
+        $type = trim((string) ($_GET['type'] ?? 'student_registration'));
+        $classId = (int) ($_GET['class_id'] ?? 0);
+        $examId = (int) ($_GET['exam_id'] ?? 0);
+        $compId = (int) ($_GET['competition_id'] ?? 0);
+        $month = trim((string) ($_GET['month'] ?? ''));
+        $dateFrom = trim((string) ($_GET['from'] ?? ''));
+        $dateTo = trim((string) ($_GET['to'] ?? ''));
+        $sectionId = (int) ($_GET['section_id'] ?? 0);
+        $title = '';
+        $headers = [];
+        $rows = [];
+        $meta = [];
+        switch ($type) {
+            case 'student_registration':
+            case 'grade_students':
+                $title = $type === 'grade_students' ? 'ශ්‍රේණි අනුව සිසු නාමලේඛනය' : 'සිසු ලියාපදිංචි වාර්තාව';
+                $headers = ['සිසු අංකය', 'සිසුවාගේ නම', 'ශ්‍රේණිය', 'උපන් දිනය', 'ලිපිනය', 'දෙමාපිය / භාරකරු', 'දුරකථන', 'ලියාපදිංචි දිනය'];
+                $sql = "SELECT s.student_code, s.full_name, c.grade_name, s.dob, s.address,
+                               COALESCE(NULLIF(p.father_name,''), NULLIF(p.mother_name,''), p.guardian_name, '-') AS parent_name,
+                               COALESCE(NULLIF(p.father_phone,''), NULLIF(p.mother_phone,''), p.guardian_phone, '-') AS phone,
+                               s.registration_date
+                        FROM students s
+                        LEFT JOIN classes c ON c.id = s.class_id
+                        LEFT JOIN parents p ON p.id = s.parent_id
+                        WHERE s.status = 'active'";
+                $params = [];
+                if ($classId > 0) {
+                    $sql .= ' AND s.class_id = ?';
+                    $params[] = $classId;
+                }
+                $sql .= ' ORDER BY c.grade_number ASC, s.full_name ASC';
+                $st = $pdo->prepare($sql);
+                $st->execute($params);
+                foreach ($st->fetchAll() as $r) {
+                    $rows[] = array_values($r);
+                }
+                break;
+            case 'teachers':
+                $title = 'ආචාර්ය මණ්ඩල තොරතුරු වාර්තාව';
+                $canSens = Auth::hasPermission('teachers.sensitive', $user);
+                $headers = ['ආචාර්ය අංකය', 'සම්පූර්ණ නම', 'ලිපිනය', 'රැකියාව', 'පත්වීම් දිනය', 'දුරකථන', 'සුදුසුකම්', 'බැංකු තොරතුරු'];
+                foreach ($pdo->query('SELECT * FROM teachers ORDER BY id ASC')->fetchAll() as $t) {
+                    $quals = implode(', ', json_decode((string) $t['qualifications_json'], true) ?: []);
+                    $bank = $canSens ? ($t['bank_name_branch'] . ' (' . $t['bank_account_masked'] . ')') : 'සීමිතයි';
+                    $rows[] = [$t['teacher_code'], $t['full_name'], $t['address'], $t['occupation'], $t['appointment_date'], $t['phone'], $quals, $bank];
+                }
+                break;
+            case 'parents':
+                $title = 'දෙමාපිය හා භාරකරු තොරතුරු වාර්තාව';
+                $headers = ['පවුල් අංකය', 'පියාගේ නම', 'පියාගේ ලිපිනය', 'පියාගේ දුරකථන / WA', 'මවගේ නම', 'මවගේ දුරකථන / WA', 'භාරකරු', 'දරුවන්'];
+                $sql = "SELECT p.family_code, p.father_name, p.father_address,
+                               TRIM(COALESCE(p.father_phone,'') || ' / ' || COALESCE(p.father_whatsapp,''), ' /') AS father_contacts,
+                               p.mother_name,
+                               TRIM(COALESCE(p.mother_phone,'') || ' / ' || COALESCE(p.mother_whatsapp,''), ' /') AS mother_contacts,
+                               p.guardian_name,
+                               (SELECT GROUP_CONCAT(s.full_name || ' (' || COALESCE(c.grade_name,'') || ')', ', ')
+                                FROM students s LEFT JOIN classes c ON c.id = s.class_id WHERE s.parent_id = p.id) AS children
+                        FROM parents p ORDER BY p.id ASC";
+                foreach ($pdo->query($sql)->fetchAll() as $r) {
+                    $rows[] = array_values($r);
+                }
+                break;
